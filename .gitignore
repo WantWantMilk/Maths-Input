@@ -1,0 +1,12 @@
+# .NET and Visual Studio
+**/bin/
+**/obj/
+**/publish/
+.vs/
+*.user
+*.suo
+
+# Release artifacts
+/Maths Input/
+/Maths Input Setup.exe
+/Maths Input Update.exe
