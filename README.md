@@ -13,7 +13,7 @@ Maths Input 是一款 Windows 手写数学输入面板。它延续了经典数�
 
 需要 Windows 10 版本 2004 或更高版本，或 Windows 11（x64），并启用 Windows「可选功能」中的「数学识别器」。
 
-在 GitHub 的 **Releases** 页面下载并运行 `Maths Input Setup.exe`。安装目录默认为 `D:\MathsInput`，安装时可以修改。已经安装 1.0.0 的用户可以先关闭面板，再运行 `Maths Input Update.exe` 更新到 1.1.0。
+在 GitHub 的 **Releases** 页面下载并运行安装程序。安装目录默认为 `D:\MathsInput`，安装时可以修改。已经安装 1.0.0 的用户可以先关闭面板，再运行 `Maths Input Update.exe` 更新到 1.0.1。
 
 1. 将光标放在目标应用的编辑位置。
 2. 直接在 Maths Input 的黄色区域书写，在上方确认识别结果。
